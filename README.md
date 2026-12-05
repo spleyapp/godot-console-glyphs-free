@@ -4,6 +4,7 @@
 [![SynthJuice + GodotConsoleKit — Pure WebAudio Procedural Game SFX & Godot 4 Console-Readiness Kit](./docs/preview.png)](https://synthjuice.netlify.app)
 
 > **Live Browser Procedural SFX Studio & Console Kit Preview:** [synthjuice.netlify.app](https://synthjuice.netlify.app) · **100% Pure DSP (ZERO itch.io AI-Generated Tag!)** · **Sibling Visual VFX Studio:** [ShaderDrop](https://shaderdrop-studio.netlify.app)
+> **Technical Deep Dive:** [Zero-AI Pure-DSP WebAudio 16-Bit WAVs, Free Godot 4 Console Porting & 60fps GLSL Shaders (DEV.to)](https://dev.to/spleyapp/zero-ai-pure-dsp-webaudio-16-bit-wavs-free-godot-4-console-porting-60fps-glsl-shaders-without-342j) · **All 9 Live Spley Tools:** [spleyapp.github.io](https://spleyapp.github.io/)
 <!-- SPLEY-HERO-END -->
 
 Drop-in Godot 4.3+ `InputGlyphManager.gd` + 12 crisp vector SVG button glyphs for **PlayStation 5 DualSense, Xbox Series X|S, Nintendo Switch, and Keyboard/Mouse** — riding the Dec 2026 free Godot console porting wave!
